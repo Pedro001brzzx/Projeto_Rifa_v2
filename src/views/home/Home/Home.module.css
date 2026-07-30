@@ -1,0 +1,149 @@
+.pagina {
+  max-width: var(--largura-max);
+  margin: 0 auto;
+  padding: var(--esp-6) var(--esp-4) 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--esp-8);
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  border-radius: var(--raio-lg);
+  padding: var(--esp-8) var(--esp-6);
+  overflow: hidden;
+  background:
+    radial-gradient(120% 120% at 100% 0%, rgba(109, 40, 217, 0.55), transparent 55%),
+    radial-gradient(120% 120% at 0% 100%, rgba(34, 197, 94, 0.35), transparent 55%),
+    var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+}
+
+.heroConteudo {
+  max-width: 620px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--esp-4);
+}
+
+.heroTitulo {
+  font-size: var(--txt-3xl);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+.heroTitulo span {
+  color: var(--cor-acento);
+}
+
+.heroTexto {
+  color: var(--cor-texto-suave);
+  font-size: var(--txt-lg);
+  max-width: 52ch;
+}
+
+.heroAcoes {
+  display: flex;
+  gap: var(--esp-3);
+  flex-wrap: wrap;
+  margin-top: var(--esp-2);
+}
+
+/* Seções */
+.secao {
+  display: flex;
+  flex-direction: column;
+  gap: var(--esp-4);
+}
+
+.secaoCabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.secaoTitulo {
+  font-size: var(--txt-2xl);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--esp-4);
+}
+
+/* Como funciona */
+.comoFunciona {
+  display: flex;
+  flex-direction: column;
+  gap: var(--esp-5);
+  padding: var(--esp-6);
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-lg);
+}
+
+.passos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--esp-4);
+}
+
+.passo {
+  position: relative;
+  padding: var(--esp-5);
+  background: var(--cor-fundo);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--esp-2);
+}
+
+.passoNumero {
+  position: absolute;
+  top: var(--esp-4);
+  right: var(--esp-4);
+  font-size: var(--txt-2xl);
+  font-weight: 800;
+  color: var(--cor-borda);
+}
+
+.passoIcone {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--raio-md);
+  background: var(--cor-primaria-clara);
+  color: var(--cor-primaria-escura);
+  margin-bottom: var(--esp-2);
+}
+
+.passoTitulo {
+  font-size: var(--txt-md);
+  font-weight: 700;
+}
+
+.passoTexto {
+  color: var(--cor-texto-suave);
+  font-size: var(--txt-sm);
+}
+
+@media (max-width: 720px) {
+  .hero {
+    padding: var(--esp-6) var(--esp-4);
+  }
+
+  .heroTitulo {
+    font-size: var(--txt-2xl);
+  }
+
+  .passos {
+    grid-template-columns: 1fr;
+  }
+}

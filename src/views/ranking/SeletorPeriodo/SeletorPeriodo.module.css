@@ -1,0 +1,31 @@
+.grupo {
+  display: inline-flex;
+  padding: var(--esp-1);
+  gap: var(--esp-1);
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-full);
+}
+
+.opcao {
+  padding: 0.45rem 1rem;
+  border-radius: var(--raio-full);
+  border: none;
+  background: transparent;
+  color: var(--cor-texto-suave);
+  font-size: var(--txt-sm);
+  font-weight: 600;
+}
+
+.opcao:hover {
+  color: var(--cor-texto);
+}
+
+.ativo {
+  background: var(--cor-primaria);
+  color: #fff;
+}
+
+.ativo:hover {
+  color: #fff;
+}

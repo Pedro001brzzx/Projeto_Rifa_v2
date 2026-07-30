@@ -1,0 +1,28 @@
+.wrapper {
+  display: flex;
+  align-items: center;
+  gap: var(--esp-3);
+}
+
+.trilho {
+  flex: 1;
+  height: 8px;
+  background: var(--cor-superficie-2);
+  border-radius: var(--raio-full);
+  overflow: hidden;
+}
+
+.preenchimento {
+  height: 100%;
+  border-radius: var(--raio-full);
+  background: linear-gradient(90deg, var(--cor-acento), var(--cor-destaque));
+  transition: width 0.4s ease;
+}
+
+.rotulo {
+  font-size: var(--txt-xs);
+  font-weight: 600;
+  color: var(--cor-texto-suave);
+  min-width: 3ch;
+  text-align: right;
+}

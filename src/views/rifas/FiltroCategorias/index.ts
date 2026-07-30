@@ -1,0 +1,1 @@
+export { FiltroCategorias } from "./FiltroCategorias";

@@ -1,0 +1,1 @@
+export { SeletorCotas } from "./SeletorCotas";

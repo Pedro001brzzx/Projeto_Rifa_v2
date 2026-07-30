@@ -1,0 +1,39 @@
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--esp-2);
+}
+
+.rotulo {
+  font-size: var(--txt-sm);
+  font-weight: 600;
+  color: var(--cor-texto-suave);
+}
+
+.input {
+  width: 100%;
+  padding: 0.75rem 0.9rem;
+  background: var(--cor-fundo);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-md);
+  color: var(--cor-texto);
+  transition: border-color 0.2s ease;
+}
+
+.input::placeholder {
+  color: var(--cor-texto-fraco);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--cor-acento);
+}
+
+.comErro {
+  border-color: var(--cor-erro);
+}
+
+.mensagemErro {
+  font-size: var(--txt-xs);
+  color: var(--cor-erro);
+}

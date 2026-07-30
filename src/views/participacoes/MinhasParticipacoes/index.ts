@@ -1,0 +1,1 @@
+export { MinhasParticipacoes } from "./MinhasParticipacoes";

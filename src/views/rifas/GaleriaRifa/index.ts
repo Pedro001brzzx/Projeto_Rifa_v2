@@ -1,0 +1,1 @@
+export { GaleriaRifa } from "./GaleriaRifa";

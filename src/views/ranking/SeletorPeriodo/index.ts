@@ -1,0 +1,1 @@
+export { SeletorPeriodo } from "./SeletorPeriodo";

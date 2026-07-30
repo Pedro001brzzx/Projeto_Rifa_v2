@@ -1,0 +1,38 @@
+.barra {
+  display: flex;
+  gap: var(--esp-2);
+  overflow-x: auto;
+  padding-bottom: var(--esp-2);
+  scrollbar-width: none;
+}
+
+.barra::-webkit-scrollbar {
+  display: none;
+}
+
+.chip {
+  flex: 0 0 auto;
+  padding: 0.5rem 1rem;
+  border-radius: var(--raio-full);
+  border: 1px solid var(--cor-borda);
+  background: var(--cor-superficie);
+  color: var(--cor-texto-suave);
+  font-size: var(--txt-sm);
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.chip:hover {
+  color: var(--cor-texto);
+  border-color: var(--cor-texto-suave);
+}
+
+.ativo {
+  background: var(--cor-primaria);
+  border-color: var(--cor-primaria);
+  color: #fff;
+}
+
+.ativo:hover {
+  color: #fff;
+}

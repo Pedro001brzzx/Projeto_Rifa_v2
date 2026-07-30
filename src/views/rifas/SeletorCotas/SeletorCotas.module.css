@@ -1,0 +1,106 @@
+.seletor {
+  display: flex;
+  flex-direction: column;
+  gap: var(--esp-4);
+  padding: var(--esp-5);
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-lg);
+}
+
+.linhaPreco {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.rotulo {
+  color: var(--cor-texto-suave);
+  font-size: var(--txt-sm);
+}
+
+.preco {
+  font-size: var(--txt-xl);
+  color: var(--cor-acento);
+}
+
+.atalhos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--esp-2);
+}
+
+.atalho {
+  padding: 0.5rem;
+  border-radius: var(--raio-md);
+  border: 1px solid var(--cor-borda);
+  background: var(--cor-superficie-2);
+  color: var(--cor-texto);
+  font-weight: 700;
+  font-size: var(--txt-sm);
+}
+
+.atalho:hover:not(:disabled) {
+  border-color: var(--cor-acento);
+}
+
+.contador {
+  display: flex;
+  align-items: stretch;
+  gap: var(--esp-2);
+}
+
+.passo {
+  width: 48px;
+  border-radius: var(--raio-md);
+  border: 1px solid var(--cor-borda);
+  background: var(--cor-superficie-2);
+  color: var(--cor-texto);
+  font-size: var(--txt-xl);
+  line-height: 1;
+}
+
+.passo:hover:not(:disabled) {
+  border-color: var(--cor-acento);
+}
+
+.input {
+  flex: 1;
+  text-align: center;
+  padding: 0.75rem;
+  border-radius: var(--raio-md);
+  border: 1px solid var(--cor-borda);
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
+  font-size: var(--txt-lg);
+  font-weight: 700;
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+.input::-webkit-outer-spin-button,
+.input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.total {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding-top: var(--esp-3);
+  border-top: 1px solid var(--cor-borda);
+  color: var(--cor-texto-suave);
+  font-size: var(--txt-sm);
+}
+
+.totalValor {
+  font-size: var(--txt-2xl);
+  color: var(--cor-texto);
+}
+
+.aviso {
+  font-size: var(--txt-xs);
+  color: var(--cor-texto-fraco);
+  text-align: center;
+}

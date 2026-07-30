@@ -1,0 +1,1 @@
+export { DetalheRifa } from "./DetalheRifa";

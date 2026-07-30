@@ -1,0 +1,1 @@
+export { RifaCard } from "./RifaCard";

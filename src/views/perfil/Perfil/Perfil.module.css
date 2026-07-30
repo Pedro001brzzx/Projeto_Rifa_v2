@@ -1,0 +1,143 @@
+.pagina {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: var(--esp-6) var(--esp-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--esp-5);
+}
+
+.topo {
+  display: flex;
+  align-items: center;
+  gap: var(--esp-4);
+  padding: var(--esp-5);
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-lg);
+}
+
+.avatarWrap {
+  position: relative;
+  width: 76px;
+  height: 76px;
+  flex: 0 0 auto;
+  border-radius: var(--raio-full);
+  overflow: hidden;
+  background: var(--cor-superficie-2);
+}
+
+.avatar {
+  object-fit: cover;
+}
+
+.identidade {
+  flex: 1;
+  min-width: 0;
+}
+
+.nome {
+  font-size: var(--txt-xl);
+  font-weight: 800;
+}
+
+.membro {
+  color: var(--cor-texto-suave);
+  font-size: var(--txt-sm);
+}
+
+.estatisticas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--esp-3);
+}
+
+.estatistica {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--esp-1);
+  padding: var(--esp-4);
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-lg);
+  text-align: center;
+}
+
+.estatIcone {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--raio-md);
+  background: var(--cor-primaria-clara);
+  color: var(--cor-primaria-escura);
+  margin-bottom: var(--esp-1);
+}
+
+.estatValor {
+  font-size: var(--txt-lg);
+  font-weight: 800;
+}
+
+.estatRotulo {
+  font-size: var(--txt-xs);
+  color: var(--cor-texto-suave);
+}
+
+.dados {
+  padding: var(--esp-5);
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-lg);
+}
+
+.dadosTitulo {
+  font-size: var(--txt-lg);
+  font-weight: 700;
+  margin-bottom: var(--esp-4);
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--esp-4);
+}
+
+.acoes {
+  margin-top: var(--esp-4);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.atalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--esp-4) var(--esp-5);
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-lg);
+  font-weight: 600;
+  color: var(--cor-texto);
+}
+
+.atalho span {
+  display: flex;
+  align-items: center;
+  gap: var(--esp-2);
+}
+
+.atalho:hover {
+  border-color: var(--cor-primaria);
+}
+
+@media (max-width: 560px) {
+  .estatisticas {
+    grid-template-columns: 1fr;
+  }
+
+  .grade {
+    grid-template-columns: 1fr;
+  }
+}

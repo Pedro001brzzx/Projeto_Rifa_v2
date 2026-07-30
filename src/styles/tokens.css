@@ -1,0 +1,64 @@
+/* Tokens de design — fonte única de verdade para cor, espaço, raio e tipografia.
+   Trocar a paleta inteira é editar este arquivo. */
+
+:root {
+  /* Cores de marca */
+  --cor-primaria: #6d28d9;
+  --cor-primaria-escura: #5b21b6;
+  --cor-primaria-clara: #ede9fe;
+  --cor-acento: #22c55e;
+  --cor-acento-escura: #16a34a;
+  --cor-destaque: #f59e0b;
+
+  /* Superfícies */
+  --cor-fundo: #0f0d17;
+  --cor-superficie: #1a1726;
+  --cor-superficie-2: #241f36;
+  --cor-borda: #322b47;
+
+  /* Texto */
+  --cor-texto: #f5f3ff;
+  --cor-texto-suave: #b9b2d0;
+  --cor-texto-fraco: #7c7591;
+
+  /* Estados */
+  --cor-sucesso: #22c55e;
+  --cor-aviso: #f59e0b;
+  --cor-erro: #ef4444;
+  --cor-info: #3b82f6;
+
+  /* Espaçamento (escala 4px) */
+  --esp-1: 0.25rem;
+  --esp-2: 0.5rem;
+  --esp-3: 0.75rem;
+  --esp-4: 1rem;
+  --esp-5: 1.5rem;
+  --esp-6: 2rem;
+  --esp-7: 3rem;
+  --esp-8: 4rem;
+
+  /* Raio */
+  --raio-sm: 6px;
+  --raio-md: 10px;
+  --raio-lg: 16px;
+  --raio-full: 999px;
+
+  /* Tipografia */
+  --fonte-base: var(--fonte-sans, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif);
+  --txt-xs: 0.75rem;
+  --txt-sm: 0.875rem;
+  --txt-md: 1rem;
+  --txt-lg: 1.25rem;
+  --txt-xl: 1.5rem;
+  --txt-2xl: 2rem;
+  --txt-3xl: 2.75rem;
+
+  /* Sombra */
+  --sombra-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --sombra-md: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --sombra-lg: 0 20px 50px rgba(0, 0, 0, 0.45);
+
+  /* Layout */
+  --largura-max: 1160px;
+  --altura-cabecalho: 68px;
+}
